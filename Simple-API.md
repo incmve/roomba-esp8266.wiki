@@ -6,7 +6,7 @@ Start cleaning:
 http://xxx.xxx.xxx.xxx/api?action=roomba&value=start
 ```
 
-And dock:
+Dock:
 ```
 http://xxx.xxx.xxx.xxx/api?action=dock&value=home
 ```
