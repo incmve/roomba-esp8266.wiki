@@ -10,6 +10,7 @@
  * [Tools](https://github.com/incmve/roomba-eps8266/wiki/Tools)
 
 * Unlisted pages
+ * [Simple file upload](https://github.com/incmve/roomba-eps8266/wiki/Simple-file-upload)
  * 
 
 * [Simple API](https://github.com/incmve/roomba-eps8266/wiki/Simple-API)
