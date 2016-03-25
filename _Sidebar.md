@@ -6,8 +6,8 @@
 * Flashing
  * [Flashing](https://github.com/incmve/roomba-eps8266/wiki/Flashing)
 
-* System
- * [System](https://github.com/incmve/roomba-eps8266/wiki/System)
+* Tools
+ * [Tools](https://github.com/incmve/roomba-eps8266/wiki/Tools)
 
 * Unlisted pages
  * 
