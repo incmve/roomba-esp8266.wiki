@@ -16,3 +16,17 @@ and you can edit the AP settings, when the ESP can't connect to your WIFI it wil
 const char *APssid = "Roombot";
 const char *APpassword = "thereisnospoon";
 ```
+
+After the first boot the IP is displayed in your serial monitor.
+```
+Connected to ssid
+IP address: xxx.xxx.xxx.xxx
+Hostname: Roombot
+HTTP server started
+```
+
+Now you can upload the files to SPIFFS
+Go to http://xxx.xxx.xxx.xxx/fupload
+Select and upload all SPIFFS files (multiple files at once possible)
+Then go to your main page and do your thing
+http://xxx.xxx.xxx.xxx/
