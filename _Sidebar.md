@@ -11,6 +11,6 @@
 
 * Unlisted pages
  * [Simple file upload](https://github.com/incmve/roomba-eps8266/wiki/Simple-file-upload)
- * 
+ * [Format](https://github.com/incmve/roomba-eps8266/wiki/Format-SPIFFS)
 
 * [Simple API](https://github.com/incmve/roomba-eps8266/wiki/Simple-API)
