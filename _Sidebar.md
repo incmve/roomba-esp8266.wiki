@@ -3,8 +3,8 @@
 * Hardware
  * [Hardware](https://github.com/incmve/roomba-eps8266/wiki/Hardware)
 
-* Flashing
- * [Flashing](https://github.com/incmve/roomba-eps8266/wiki/Installing)
+* Installing
+ * [Installing](https://github.com/incmve/roomba-eps8266/wiki/Installing)
 
 * Tools
  * [Tools](https://github.com/incmve/roomba-eps8266/wiki/Tools)
