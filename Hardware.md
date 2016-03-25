@@ -3,7 +3,9 @@ Your ESP will not take more then 9V on Vin.
 
 The RX/TX lines are 5V, it would be wise to add an voltage divider on the ESP RX pin.
 I used 20K and 10K resistors for the voltage divider
-[IMAGE voltage divider.png]
+
+![alt tag](https://github.com/incmve/roomba-eps8266/blob/master/Images/voltage%20divider.png)
 
 The roomba connector is a standard 7 DIN
-[IMAGE din.jpg]
+
+![alt tag](https://github.com/incmve/roomba-eps8266/blob/master/Images/DIN.JPG)
